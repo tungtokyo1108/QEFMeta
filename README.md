@@ -149,9 +149,6 @@ prepared state, which is now a regression test.
 
 ## Reproducing the paper
 
-The benchmark tables are **not** reproducible from this repository alone,
-and the repository does not pretend otherwise.
-
 Table 1 compares eleven fusion operators across 30 simulated communities.
 Each community is built by simulating reads from reference genomes and
 classifying them with Kraken 2 against **two database variants**, so
@@ -165,9 +162,6 @@ reproducing it from scratch needs:
 Anyone wanting to re-run the benchmark will have to obtain the sequence
 data and build the databases themselves; the manuscript's Methods section
 states the accessions, database parameters and read-simulation settings.
-What this repository guarantees is narrower and fully checkable: **the
-fusion engine and its circuits are here, they run, and the test suite
-verifies them against classical oracles and against each other.**
 
 ## Layout
 
@@ -187,11 +181,6 @@ src/qefmeta/
 tests/                pytest suite
 examples/             runnable demos
 ```
-
-## Citation
-
-Manuscript under review. Please cite the paper once published; this
-README will be updated with the reference.
 
 ## License
 
