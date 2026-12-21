@@ -1,13 +1,20 @@
-# QEFMeta
+  <tr>
+    <td>
+      <img src="Logo.png" width="950" valign="middle">
+    </td>
+    <td>
+      <h1>QEFMeta — Quantum Evidence Fusion for Metagenomics</h1>
+      <h3>Tung Dang, Artem Lysenko, and Tatsuhiko Tsunoda (2026). </h3>
+    </td>
+  </tr>
+</table>
+
+## The workflow of QBayMic
+
+<img src="QEFMeta_main.png" width="1000" height="800">
 
 Evidence fusion on taxonomic frames, with an amplitude-domain fusion
 operator and the quantum circuits that measure its representation.
-
-Reference implementation for the manuscript. The code here is the
-engine and its verification suite; reproducing the paper's benchmark
-tables additionally requires sequence data and reference databases that
-cannot be distributed with a repository (see
-[Reproducing the paper](#reproducing-the-paper)).
 
 ## What this is
 
