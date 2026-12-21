@@ -1,0 +1,60 @@
+Metadata-Version: 2.4
+Name: qefmeta
+Version: 0.1.0
+Summary: Quantum evidence fusion on taxonomic frames
+Author: Dang Thanh Tung
+License: MIT License
+        
+        Copyright (c) 2026 tungtokyo1108
+        
+        Permission is hereby granted, free of charge, to any person obtaining a copy
+        of this software and associated documentation files (the "Software"), to deal
+        in the Software without restriction, including without limitation the rights
+        to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+        copies of the Software, and to permit persons to whom the Software is
+        furnished to do so, subject to the following conditions:
+        
+        The above copyright notice and this permission notice shall be included in all
+        copies or substantial portions of the Software.
+        
+        THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+        IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+        FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+        AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+        LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+        OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+        SOFTWARE.
+        
+Project-URL: Homepage, https://github.com/tungtokyo1108/QEFMeta
+Project-URL: Issues, https://github.com/tungtokyo1108/QEFMeta/issues
+Keywords: metagenomics,evidence-theory,dempster-shafer,quantum-information,taxonomy
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: Science/Research
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Topic :: Scientific/Engineering :: Bio-Informatics
+Classifier: Topic :: Scientific/Engineering :: Physics
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy>=1.24
+Requires-Dist: scipy>=1.10
+Provides-Extra: qiskit
+Requires-Dist: qiskit>=1.0; extra == "qiskit"
+Requires-Dist: qiskit-aer>=0.14; extra == "qiskit"
+Provides-Extra: pennylane
+Requires-Dist: pennylane>=0.35; extra == "pennylane"
+Provides-Extra: quantum
+Requires-Dist: qiskit>=1.0; extra == "quantum"
+Requires-Dist: qiskit-aer>=0.14; extra == "quantum"
+Requires-Dist: pennylane>=0.35; extra == "quantum"
+Provides-Extra: test
+Requires-Dist: pytest>=7.0; extra == "test"
+Provides-Extra: all
+Requires-Dist: qiskit>=1.0; extra == "all"
+Requires-Dist: qiskit-aer>=0.14; extra == "all"
+Requires-Dist: pennylane>=0.35; extra == "all"
+Requires-Dist: pytest>=7.0; extra == "all"
+Dynamic: license-file
+
+# QEFMeta
