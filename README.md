@@ -1,7 +1,7 @@
 <table border="0">
   <tr>
     <td>
-      <img src="Logo.png" width="950" valign="middle">
+      <img src="Logo.png" width="1000" valign="middle">
     </td>
     <td>
       <h1>QEFMeta — Quantum Evidence Fusion for Metagenomics</h1>
