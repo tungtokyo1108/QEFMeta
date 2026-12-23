@@ -10,7 +10,7 @@
   </tr>
 </table>
 
-## The workflow of QBayMic
+## The workflow of QEFMeta
 
 <img src="QEFMeta_main.png" width="1000" height="800">
 
