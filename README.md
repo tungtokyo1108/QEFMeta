@@ -5,7 +5,7 @@
     </td>
     <td>
       <h1>QEFMeta — Quantum Evidence Fusion for Metagenomics</h1>
-      <h3>Tung Dang, Artem Lysenko, and Tatsuhiko Tsunoda (2026). </h3>
+      <h3>Tung Dang, Artem Lysenko, and Tatsuhiko Tsunoda (2026). bioRxiv, 2026-12-22. doi: https://doi.org/10.64898/2026.12.20.775674 </h3>
     </td>
   </tr>
 </table>
